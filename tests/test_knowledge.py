@@ -48,6 +48,19 @@ class KnowledgeBaseTest(unittest.TestCase):
         for p in (KB / "raw").rglob("*.json"):
             json.loads(p.read_text(encoding="utf-8"))
 
+    def test_apex_stats_records(self):
+        records = json.loads((KB / "apex" / "stats_2025_2026.json").read_text(encoding="utf-8"))
+        self.assertGreater(len(records), 50)
+        for r in records:
+            self.assertIn(r["verification"], {"unverified", "checked_against_source_2026-12-06"})
+            self.assertTrue(r.get("source_url"), r)
+            slug = r.get("slug")
+            if slug:
+                self.assertTrue((KB / "heroes" / f"{slug}.md").exists(), slug)
+            for s in r.get("slugs") or []:
+                if s:
+                    self.assertTrue((KB / "heroes" / f"{s}.md").exists(), s)
+
 
 if __name__ == "__main__":
     unittest.main()

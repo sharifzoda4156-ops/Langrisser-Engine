@@ -50,7 +50,7 @@ verified mechanic under AGENTS.md (see "Trust levels").
 | `raw/nothingkane/battle-formulas.md` | damage formula notes (2018 decompile + wiki calculator) | ZH |
 | `raw/bannernews/*.json` | full extracted bannernews tables (builds, bonds, class stats) | RU/EN |
 | `mechanics/` | how to use the formula sources in this repo | EN |
-| `apex/` | Apex Arena knowledge: format, meta, ban/pick data, opponents | EN/RU |
+| `apex/` | Apex Arena: 2025–2026 stats (`stats_2025_2026.json`, verified flags), format, opponents | EN/RU |
 
 Name columns: **EN** is the Global English name (bannernews), **RU** the Russian
 community name, **ZH** the Traditional Chinese name from the TW client.

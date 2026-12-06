@@ -5,11 +5,12 @@ where knowledge/apex/stats_2025_2026.json marks a record
 "checked_against_source_2026-12-06". Machine-readable version with hero slugs:
 knowledge/apex/stats_2025_2026.json. Hero name -> slug mapping notes are in
 knowledge/apex/README.md.
+Global-статистика удалена из этого файла и из JSON (решение владельца 2026-12-06).
 -->
 
 # Langrisser Mobile — Apex Arena / 巅峰竞技场, 2025–2026
 
-Дата проверки: 2026-12-06. Приоритет CN > Global > JP; CN S27 исключён по запросу (турнир ещё не завершён); при анализе меты приоритет свежих сезонов. Только классический рейтинговый Apex и плей-офф; другие PvP-режимы не смешивать.
+Дата проверки: 2026-12-06. Приоритет CN > JP; CN S27 исключён по запросу (турнир ещё не завершён); при анализе меты приоритет свежих сезонов. Только классический рейтинговый Apex и плей-офф; другие PvP-режимы не смешивать.
 
 `—` / `null` = нет проверенного значения (не ноль). Pick = выход в бой; box = присутствие в составе из 15 героев; first ban/pick ≠ общий ban/pick. Rank = место по соответствующему показателю, не процент. Tier = экспертная оценка, не статистика. Размер выборок и знаменатели не опубликованы в найденных сводках. Не объединять сезоны с одинаковыми номерами разных серверов.
 
@@ -100,57 +101,6 @@ knowledge/apex/README.md.
 
 Видео статистики плей-офф S21 (числа из кадров не извлечены): https://www.youtube.com/watch?v=k2z0RiPdLVo
 
-## Global
-
-### Global S26 / S25 / S24 (2026)
-
-- S26: старт 2026-10-29 (перепост анонса) — [источник](https://www.reddit.com/r/langrisser/comments/1xhcnng/october_29th_weekly_update_preview/); сводных процентов не найдено.
-- S25: старт 2026-07-16 (перепост анонса) — [источник](https://www.reddit.com/r/langrisser/comments/1uwsyeh/july_16th_weekly_update_preview/); сводных процентов не найдено.
-- S24: старт 2026-04-02 (перепост анонса) — [источник](https://www.reddit.com/r/langrisser/comments/1s9767k/april_2nd_weekly_update_preview/); сводных процентов не найдено.
-
-S25: [сообщение игрока о #1 ладдера](https://www.reddit.com/r/langrisser/comments/1wm2pvd/1_on_s25_global_ladder/), сентябрь 2026; самоотчёт, не чемпион плей-офф; полный box не подтверждён. [Обсуждение меты и Discord, август 2026](https://www.reddit.com/r/langrisser/comments/1vte7na/tier_list_for_pvp_global_or_in_general/) — рекомендуют анализировать CN/TW champion boxes, без статистики.
-
-### Global S23 — 2026-02-16
-
-Источник: [G23](https://us-news.zlongame.com/jx/mzInfoNewsEn/20260216/9741.html); дата: 2026-02-16; тип: official; выборка: ladder_snapshot.
-
-| Герой | Pick % | Ban % | Win % | 1st ban % | Pick rank | Box rank | 1st pick rank | Tier | Доп. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sword of Light & Shadow | — | — | 54.1 | — | — | — | — | — | — |
-| Dragonslayer | — | — | 53.8 | — | 1 | — | — | — | — |
-| Eshean | — | — | 53.2 | — | 2 | — | — | — | — |
-| Tiaris | — | — | 53.1 | — | — | — | — | — | — |
-| Humbaba | — | — | — | — | 3 | — | — | — | award=best_rookie |
-
-### Global S21 — 2025-07-21
-
-Источник: [G21](https://us-news.zlongame.com/jx/mzInfoNewsEn/20250721/9683.html); дата: 2025-07-21; тип: official; выборка: ladder_snapshot.
-
-| Герой | Pick % | Ban % | Win % | 1st ban % | Pick rank | Box rank | 1st pick rank | Tier | Доп. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tiaris (SP discussed; combined) | — | — | 55.81 | — | — | — | — | — | — |
-| Ilia | — | — | 54.6 | — | — | — | — | — | — |
-| Brightsummoner | — | — | 54.3 | — | 2 | — | — | — | — |
-| Eshean | — | — | 54.1 | — | — | — | — | — | — |
-| Enya | — | — | — | — | 1 | — | — | — | — |
-| Dragonslayer | — | — | — | — | 3 | — | — | — | — |
-| Sylrna | — | — | — | — | — | — | — | — | award=best_rookie |
-
-### Global S19 — отчёт 2025-01-20
-
-Пограничные данные: отчёт за 2025, часть сезона могла проходить в 2024; низкий приоритет для современной меты. S20 и S22: проверенных агрегатов не найдено.
-
-Источник: [G19](https://us-news.zlongame.com/jx/mzInfoNewsEn/20250120/9615.html); дата: 2025-01-20; тип: official; выборка: ladder_summary.
-
-| Герой | Pick % | Ban % | Win % | 1st ban % | Pick rank | Box rank | 1st pick rank | Tier | Доп. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Brightsummoner | — | — | 52.97 | — | 2 | — | — | — | — |
-| Eshean | — | — | 52.8 | — | — | — | — | — | — |
-| Ymir | — | — | 52.7 | — | — | — | — | — | — |
-| Enya | — | 94.6 | 52.3 | — | — | — | — | — | — |
-| Awakened One | — | — | — | — | 1 | — | — | — | — |
-| Isolde | — | — | — | — | 3 | — | — | — | — |
-
 ## JP — Япония
 
 ### JP S21 — отчёт 2026-06-05
@@ -198,7 +148,7 @@ JP S22/S23: численных сводок не найдено; [официал
 
 - Поиск по индексируемым китайским, английским и японским источникам, включая NGA, Bilibili, TapTap, 百度贴吧, Gamekee, Reddit. Закрытый Discord, 小黑盒, Weibo и внутриигровые базы не обследованы напрямую. Видео и скриншоты матчей не расшифрованы; полный top-10 и составы чемпионов не подтверждены.
 - Для текущей CN-меты получить replay/box из S26, отдельно фиксировать match ID, patch, регион, 15 героев каждой стороны, порядок BP, победителя. Из них считать conditional pick/ban/win с явным знаменателем.
-- Встроенная статистика CN с S21 персональная; не выдавать за общесерверную. Официальные Global данные — ограниченные сводки, JP — сторонняя агрегация внутриигровых данных.
+- Встроенная статистика CN с S21 персональная; не выдавать за общесерверную. Данные Global удалены из базы по решению владельца (см. knowledge/README.md: мета Global определяется по CN).
 
 ## JSON (один массив; UTF-8)
 
@@ -245,28 +195,6 @@ JP S22/S23: численных сводок не найдено; [официал
   {"type":"hero","region":"CN","season":21,"source_date":"2025-04-01","source_url":"https://www.10100.com/article/42981296","evidence_type":"community_tier","scope":"season_based_expert_estimate","hero":"兰黛尔 / Randele","pick_rate":null,"ban_rate":null,"win_rate":null,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":"T0"},
   {"type":"hero","region":"CN","season":21,"source_date":"2025-04-01","source_url":"https://www.10100.com/article/42981296","evidence_type":"community_tier","scope":"season_based_expert_estimate","hero":"冰渊凌御者","pick_rate":null,"ban_rate":null,"win_rate":null,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":"T0"},
   {"type":"hero","region":"CN","season":21,"source_date":"2025-04-01","source_url":"https://www.10100.com/article/42981296","evidence_type":"community_tier","scope":"season_based_expert_estimate","hero":"醒觉者 / Awakened One","pick_rate":null,"ban_rate":null,"win_rate":null,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":"T0"},
-  {"type":"season","region":"Global","season":26,"start_date":"2026-10-29","source_url":"https://www.reddit.com/r/langrisser/comments/1xhcnng/october_29th_weekly_update_preview/","evidence_type":"community_reposted_update","notes":"No verified aggregate hero statistics found"},
-  {"type":"season","region":"Global","season":25,"start_date":"2026-07-16","source_url":"https://www.reddit.com/r/langrisser/comments/1uwsyeh/july_16th_weekly_update_preview/","evidence_type":"community_reposted_update","notes":"No verified aggregate hero statistics found"},
-  {"type":"season","region":"Global","season":24,"start_date":"2026-04-02","source_url":"https://www.reddit.com/r/langrisser/comments/1s9767k/april_2nd_weekly_update_preview/","evidence_type":"community_reposted_update","notes":"No verified aggregate hero statistics found"},
-  {"type":"tournament","region":"Global","season":25,"notes":"Self-reported rank #1 on ladder; not playoff champion","source_url":"https://www.reddit.com/r/langrisser/comments/1wm2pvd/1_on_s25_global_ladder/","evidence_type":"self_report","box":null},
-  {"type":"hero","region":"Global","season":23,"source_date":"2026-02-16","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20260216/9741.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Sword of Light & Shadow","pick_rate":null,"ban_rate":null,"win_rate":54.1,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":23,"source_date":"2026-02-16","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20260216/9741.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Dragonslayer","pick_rate":null,"ban_rate":null,"win_rate":53.8,"first_ban_rate":null,"pick_rank":1,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":23,"source_date":"2026-02-16","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20260216/9741.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Eshean","pick_rate":null,"ban_rate":null,"win_rate":53.2,"first_ban_rate":null,"pick_rank":2,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":23,"source_date":"2026-02-16","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20260216/9741.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Tiaris","pick_rate":null,"ban_rate":null,"win_rate":53.1,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":23,"source_date":"2026-02-16","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20260216/9741.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Humbaba","pick_rate":null,"ban_rate":null,"win_rate":null,"first_ban_rate":null,"pick_rank":3,"box_rank":null,"first_pick_rank":null,"tier":null,"award":"best_rookie"},
-  {"type":"hero","region":"Global","season":21,"source_date":"2025-07-21","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250721/9683.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Tiaris (SP discussed; combined)","pick_rate":null,"ban_rate":null,"win_rate":55.81,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":21,"source_date":"2025-07-21","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250721/9683.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Ilia","pick_rate":null,"ban_rate":null,"win_rate":54.6,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":21,"source_date":"2025-07-21","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250721/9683.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Brightsummoner","pick_rate":null,"ban_rate":null,"win_rate":54.3,"first_ban_rate":null,"pick_rank":2,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":21,"source_date":"2025-07-21","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250721/9683.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Eshean","pick_rate":null,"ban_rate":null,"win_rate":54.1,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":21,"source_date":"2025-07-21","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250721/9683.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Enya","pick_rate":null,"ban_rate":null,"win_rate":null,"first_ban_rate":null,"pick_rank":1,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":21,"source_date":"2025-07-21","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250721/9683.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Dragonslayer","pick_rate":null,"ban_rate":null,"win_rate":null,"first_ban_rate":null,"pick_rank":3,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":21,"source_date":"2025-07-21","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250721/9683.html","evidence_type":"official","scope":"ladder_snapshot","hero":"Sylrna","pick_rate":null,"ban_rate":null,"win_rate":null,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":null,"award":"best_rookie"},
-  {"type":"hero","region":"Global","season":19,"source_date":"2025-01-20","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250120/9615.html","evidence_type":"official","scope":"ladder_summary","hero":"Brightsummoner","pick_rate":null,"ban_rate":null,"win_rate":52.97,"first_ban_rate":null,"pick_rank":2,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":19,"source_date":"2025-01-20","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250120/9615.html","evidence_type":"official","scope":"ladder_summary","hero":"Eshean","pick_rate":null,"ban_rate":null,"win_rate":52.8,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":19,"source_date":"2025-01-20","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250120/9615.html","evidence_type":"official","scope":"ladder_summary","hero":"Ymir","pick_rate":null,"ban_rate":null,"win_rate":52.7,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":19,"source_date":"2025-01-20","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250120/9615.html","evidence_type":"official","scope":"ladder_summary","hero":"Enya","pick_rate":null,"ban_rate":94.6,"win_rate":52.3,"first_ban_rate":null,"pick_rank":null,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":19,"source_date":"2025-01-20","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250120/9615.html","evidence_type":"official","scope":"ladder_summary","hero":"Awakened One","pick_rate":null,"ban_rate":null,"win_rate":null,"first_ban_rate":null,"pick_rank":1,"box_rank":null,"first_pick_rank":null,"tier":null},
-  {"type":"hero","region":"Global","season":19,"source_date":"2025-01-20","source_url":"https://us-news.zlongame.com/jx/mzInfoNewsEn/20250120/9615.html","evidence_type":"official","scope":"ladder_summary","hero":"Isolde","pick_rate":null,"ban_rate":null,"win_rate":null,"first_ban_rate":null,"pick_rank":3,"box_rank":null,"first_pick_rank":null,"tier":null},
   {"type":"hero","region":"JP","season":21,"source_date":"2026-06-05","source_url":"https://gamewith.jp/langrisser/article/show/560499","evidence_type":"community_game_data","scope":"ladder_summary","hero":"Dragonslayer / 炎竜の破壊者","pick_rate":null,"ban_rate":null,"win_rate":59.44,"first_ban_rate":68.62,"pick_rank":null,"box_rank":1,"first_pick_rank":3,"tier":null},
   {"type":"hero","region":"JP","season":21,"source_date":"2026-06-05","source_url":"https://gamewith.jp/langrisser/article/show/560499","evidence_type":"community_game_data","scope":"ladder_summary","hero":"Enya / エンヤ","pick_rate":null,"ban_rate":null,"win_rate":53.89,"first_ban_rate":29.84,"pick_rank":2,"box_rank":2,"first_pick_rank":1,"tier":null},
   {"type":"hero","region":"JP","season":21,"source_date":"2026-06-05","source_url":"https://gamewith.jp/langrisser/article/show/560499","evidence_type":"community_game_data","scope":"ladder_summary","hero":"Sylrna / シエナ","pick_rate":null,"ban_rate":null,"win_rate":55.08,"first_ban_rate":null,"pick_rank":3,"box_rank":3,"first_pick_rank":2,"tier":null},

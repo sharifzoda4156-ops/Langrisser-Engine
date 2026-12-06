@@ -7,31 +7,22 @@ match records.
 
 ## Current status (2026-12-06)
 
-**Statistics 2025–2026 are in `stats_2025_2026.json`** (105 records: seasons,
-tournaments, hero stats, role ranks, rule updates for CN, Global, JP), with the
+**Statistics 2025–2026 are in `stats_2025_2026.json`** (83 records: seasons,
+tournaments, hero stats, role ranks, rule updates for CN and JP), with the
 full write-up in `research_2025_2026_gpt.md`. They were compiled by an external
 AI research run and supplied by the owner. Every record has:
 
 - `slug` / `slugs` — hero file in `knowledge/heroes/` (null where unknown),
 - `verification` — `checked_against_source_2026-12-06` (numbers re-read on the
-  source page: Global S19/S21/S23 official reports, GameWith JP S21, CN S25
-  schedule) or `unverified` (everything else: CN community posts, tiers, video
+  source page: GameWith JP S21, CN S25 schedule) or `unverified` (everything else: CN community posts, tiers, video
   titles, Reddit). Treat `unverified` as a lead, not a fact.
 
 What the checked sources actually say (use this when answering):
 
-- Global numbers come from the official "Langrisser Day" reports of the
-  **Points Match** (the ranked ladder stage; tiers Silver/Gold/Langrisser).
-  Win rates are "combined win rates" without sample sizes; pick ranks are
-  "most deployed" ranks. No pick % or full ban table is published.
-  - S19 (report 2025-01-20): win Brightsummoner 52.97, Eshean 52.8, Ymir 52.7,
-    Enya 52.3; Enya combined ban rate 94.6%; most deployed Awakened One >
-    Brightsummoner > Isolde.
-  - S21 (2025-07): win Tiaris 55.81, Ilia 54.6, Brightsummoner 54.3, Eshean
-    54.1; most deployed Enya > Brightsummoner > Dragonslayer; best rookie Sylrna.
-  - S23 (2026-02): win Sword of Light & Shadow 54.1, Dragonslayer 53.8,
-    Eshean 53.2, Tiaris 53.1; most deployed Dragonslayer, then Eshean and
-    Humbaba; Dragonslayer ban rate fell (no number); best rookie Humbaba.
+- Global statistics were removed from this base on the owner's decision
+  (2026-12-06): the published Global reports are old, partial and lag behind
+  China. Do not rebuild them. Determine the Global meta from **CN statistics at
+  the date the relevant hero came out in CN** (rule in `knowledge/README.md`).
 - JP S21 (GameWith, updated 2026-06-05, in-game data, no denominators): win
   Dragonslayer 59.44, Nonorin 56.70, Sword of Light & Shadow 56.01; first-ban
   Dragonslayer 68.62, Enya 29.84, SP Bozel 23.21; lineup (box of 15) top 15:
@@ -40,9 +31,7 @@ What the checked sources actually say (use this when answering):
   SP Tiaris, Liana, Ymir; deployed: Brightsummoner > Enya > Sylrna; first pick:
   Enya > Sylrna > Dragonslayer.
 
-Core heroes seen across all regions 2025–2026: Dragonslayer, Enya, Sylrna,
-Eshean, Brightsummoner, plus Gazesuccubus, Humbaba, Sovereign of the Ice Abyss,
-Awakened One, Randele, Celice. The newest CN material (S26, 2026) only names
+The newest CN material (S26, 2026) only names
 heroes in video titles; no CN-wide pick/ban percentages were found.
 
 Name mapping notes (made in this repo, not in the source): 索尼娅 (LLR) and
@@ -81,7 +70,7 @@ paste the text into a season file):
 
 ```json
 {
-  "region": "global | cn | tw",
+  "region": "cn | tw | jp",
   "season": 25,
   "dates": {"points_end": "2026-05-14", "final": "2026-05-31"},
   "sample": "top256 | top16 | owner-matches",
@@ -122,7 +111,7 @@ statistics for beating specific opponents.
 
 - For "what to ban vs X": read `opponents/X.md`, then the hero files of their
   core heroes, then suggest bans with the reason taken from skill text.
-- For "is hero H meta": check `seasons/*` for the newest season of each region;
-  China is ahead of Global, so CN popularity of a hero not yet released on
-  Global is a forecast, not current Global meta.
+- For "is hero H meta on Global": find the CN release date of H (or of the
+  newest hero in question), then use the CN statistics nearest to that date
+  (`stats_2025_2026.json`, region CN). Say that Global is inferred from CN.
 - Say how large the sample is and how old it is.

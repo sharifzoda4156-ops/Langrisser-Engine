@@ -26,6 +26,10 @@ verified mechanic under AGENTS.md (see "Trust levels").
    `catalog/enchant_sets_en.md`, `catalog/soldiers_en.md` (+ `*_zh.jsonl`).
 5. **Damage math / mechanics**: `mechanics/README.md`.
 6. **Apex meta, bans, opponents**: `apex/README.md`.
+   **Rule (owner's decision, 2026-12-06): determine the Global meta from the
+   Chinese (CN) statistics at the date the relevant hero was released in CN,
+   because Global lags China. The knowledge base holds no Global Apex
+   statistics; do not answer "current Global meta" from old Global reports.**
 7. Always say which source a number came from, and whether it is the Global
    English text or the Chinese text. If the two disagree, report both: China/TW
    is ahead of Global and may show a later rebalance.
@@ -50,7 +54,7 @@ verified mechanic under AGENTS.md (see "Trust levels").
 | `raw/nothingkane/battle-formulas.md` | damage formula notes (2018 decompile + wiki calculator) | ZH |
 | `raw/bannernews/*.json` | full extracted bannernews tables (builds, bonds, class stats) | RU/EN |
 | `mechanics/` | how to use the formula sources in this repo | EN |
-| `apex/` | Apex Arena: 2025–2026 stats (`stats_2025_2026.json`, verified flags), format, opponents | EN/RU |
+| `apex/` | Apex Arena: 2025–2026 CN/JP stats (`stats_2025_2026.json`, verified flags; no Global stats), format, opponents | EN/RU |
 
 Name columns: **EN** is the Global English name (bannernews), **RU** the Russian
 community name, **ZH** the Traditional Chinese name from the TW client.

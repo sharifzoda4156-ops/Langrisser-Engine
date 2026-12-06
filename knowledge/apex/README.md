@@ -7,15 +7,54 @@ match records.
 
 ## Current status (2026-12-06)
 
-**No pick/ban/usage statistics are stored yet.** Reasons, so a later session
-does not repeat the dead ends:
+**Statistics 2025–2026 are in `stats_2025_2026.json`** (105 records: seasons,
+tournaments, hero stats, role ranks, rule updates for CN, Global, JP), with the
+full write-up in `research_2025_2026_gpt.md`. They were compiled by an external
+AI research run and supplied by the owner. Every record has:
 
-- The Chinese community posts that publish per-season usage of the top 256
-  (Bahamut 巴哈姆特 reposts of 陸服 data, NGA, bilibili, TapTap, Biligame wiki)
-  could not be fetched from the cloud build environment (network policy allows
-  GitHub only; Bahamut also refused the web fetcher).
-- The official CN site publishes only schedules, not statistics.
-- No public GitHub dataset of Apex picks/bans was found.
+- `slug` / `slugs` — hero file in `knowledge/heroes/` (null where unknown),
+- `verification` — `checked_against_source_2026-12-06` (numbers re-read on the
+  source page: Global S19/S21/S23 official reports, GameWith JP S21, CN S25
+  schedule) or `unverified` (everything else: CN community posts, tiers, video
+  titles, Reddit). Treat `unverified` as a lead, not a fact.
+
+What the checked sources actually say (use this when answering):
+
+- Global numbers come from the official "Langrisser Day" reports of the
+  **Points Match** (the ranked ladder stage; tiers Silver/Gold/Langrisser).
+  Win rates are "combined win rates" without sample sizes; pick ranks are
+  "most deployed" ranks. No pick % or full ban table is published.
+  - S19 (report 2025-01-20): win Brightsummoner 52.97, Eshean 52.8, Ymir 52.7,
+    Enya 52.3; Enya combined ban rate 94.6%; most deployed Awakened One >
+    Brightsummoner > Isolde.
+  - S21 (2025-07): win Tiaris 55.81, Ilia 54.6, Brightsummoner 54.3, Eshean
+    54.1; most deployed Enya > Brightsummoner > Dragonslayer; best rookie Sylrna.
+  - S23 (2026-02): win Sword of Light & Shadow 54.1, Dragonslayer 53.8,
+    Eshean 53.2, Tiaris 53.1; most deployed Dragonslayer, then Eshean and
+    Humbaba; Dragonslayer ban rate fell (no number); best rookie Humbaba.
+- JP S21 (GameWith, updated 2026-06-05, in-game data, no denominators): win
+  Dragonslayer 59.44, Nonorin 56.70, Sword of Light & Shadow 56.01; first-ban
+  Dragonslayer 68.62, Enya 29.84, SP Bozel 23.21; lineup (box of 15) top 15:
+  Dragonslayer, Enya, Sylrna, Gazesuccubus, Eshean, Brightsummoner, Celice,
+  Randele, Sovereign of the Ice Abyss, Awakened One, SP Luna, SP Landius,
+  SP Tiaris, Liana, Ymir; deployed: Brightsummoner > Enya > Sylrna; first pick:
+  Enya > Sylrna > Dragonslayer.
+
+Core heroes seen across all regions 2025–2026: Dragonslayer, Enya, Sylrna,
+Eshean, Brightsummoner, plus Gazesuccubus, Humbaba, Sovereign of the Ice Abyss,
+Awakened One, Randele, Celice. The newest CN material (S26, 2026) only names
+heroes in video titles; no CN-wide pick/ban percentages were found.
+
+Name mapping notes (made in this repo, not in the source): 索尼娅 (LLR) and
+光と闇の抗命者 -> `heaven-defier`; 幽瞳幻惑使 -> `gazesuccubus`; Celica/赛利卡 ->
+`celice`; 穆宁 -> `mullin`; 维坦 -> `wehttam`; 神降者 -> `apotheosis`;
+天祐の使徒 -> `lightbringer`; 艾露莎 -> `erza` (uncertain). Nonorin has no hero
+file yet. Nicknames 二公主, 光头, 雷丘, 雷克, 王一平 are left unmapped.
+
+Earlier dead ends (so a later session does not repeat them): from the cloud
+build environment only GitHub is reachable by curl/git; Bahamut, NGA, bilibili,
+TapTap and the Biligame wiki are blocked, and the official CN site has
+schedules and patch notes but no hero statistics.
 
 Known facts with sources:
 

@@ -45,6 +45,16 @@ Regional snapshot creation, validation and explicit preview composition now work
 as data tooling and can bind to synthetic fixture matches. Actual Global/China
 combat and real-hero implementations are still absent. See docs/CONTENT_SNAPSHOTS.md.
 
+## Game knowledge base (knowledge/)
+
+For questions about heroes, skills, soldiers, gear, enchant sets, bonds, builds
+or Apex, read `knowledge/README.md` first and follow its lookup procedure
+(names.json -> heroes/<slug>.md -> catalog/ -> raw/). It merges Global English
+text (bannernews) with the TW client and wiki data (nothingkane). It is advice
+reference data only: never load it into rulesets or call it verified mechanics.
+Regenerate generated parts with scripts/knowledge/build_knowledge.py; keep the
+hand-written README.md, apex/ and mechanics/ files.
+
 ## Workflow
 
 - Work on a task branch, open a PR, then merge only when authorized by the user.

@@ -1,0 +1,202 @@
+# Common equipment — EN (bannernews), max-level stats
+
+Format: name (ru) | slot | stats | effect
+
+- **---** (Акс 9) | accessoir | DEF 48, MDEF 43 | All stats +5%. When attacked by an enemy and damaged or when dying, the enemy is inflicted with the [Loss of Control] effect for 1 turn. This equipment effect becomes unavailable for 1 turn when the unit is actively attacking. (In PVE mode, the effect is replaced with 'damage taken +20%')
+- **---** (Акс 10) | accessoir | ATK 75, INT 75 | ATK and INT +8%. When using a skill, gains 1 stack of [Grimoire Charge]. Gains an additional stack for every turn of the skill's cooldown (max 3). Cannot be dispelled. When receiving healing or a [shield], consumes 1 stack to reduce the cooldown of the skill with the longest cooldown by 1 and remove 1 debuff.
+- **Angel Feather** (Перо ангела) | accessoir | INT 75, MDEF 43 | HP +10%. Healing effects +10%. Grants immunity to stun.
+- **Apex Boots** (Апексовые сапоги) | accessoir | ATK 75, MDEF 43 | ATK +5%. Mobility +1.
+- **Apostle of doom** (Ангел бедствия) | accessoir | ATK 75, INT 75 | ATK and INT +5%. When actively attacking and entering battle, there is a 100% chance to reduce a random enemy attribute by 30% (except HP). Lasts 1 round. If it's an unmixed army, this effect cannot be removed.
+- **Astral Tesseract** (Астральный Тессеракт) | accessoir | ATK 75, INT 75 | All stats +5%. Duration of terrain effects +1. When an enemy is on your terrain effect its defensive effect is reduced by 5%. When an ally is on such terrain its defensive effect is increased by 5%.
+- **Bell of Hexen Echoes** (Колокол эха Хексен) | accessoir | ATK 75, DEF 43 | ATK, SKILL +8%. When actively attacks an enemy with a skill and enters battle, if there are no other enemies near the target, 15% HP will be restored after the battle and the unit can teleport to the start position of the turn if there are no other units on it (Trigger Cooldown: This effect can only be used again after 3 turns). (Cannot be equipped by Holy, Demon and Mage)
+- **Blood Pact** (Пакт крови) | accessoir | HP 1102 | HP +15%. Grantes immunity to effects that prevent you from being healed or buffed.
+- **Bloodthirsty Nail** (Кровопьющий шип) | accessoir | ATK 75, DEF 43 | ATK +8%. Immune to active skill silence.
+- **Bond of Arashi** (Узы Араши) | accessoir | HP 509, DEF 48 | All stats +5%. Immune to stun and passive skill silence.
+- **Celestial Planisphere** (Небесный планисферий) | accessoir | ATK 75, INT 75 | ATK and INT +5%. When actively attacking and entering battle, it silence the skill of the enemy’s accessory. If the target is a non-player hero, the effect is instead replaced with 'Damage taken increases by 10%'
+- **Cerulean Butterfly Brooch** (Лазурная брошь-бабочка) | accessoir | DEF 48, MDEF 43 | All attributes +5%. At the beginning of the round, gains 'Immunity to 1 debuff. Restores 20% HP when triggered.' Cannot be removed.'
+- **Core of Guile** (Ядро хитрости) | accessoir | DEF 48, MDEF 43 | All stats +5%. When forced into battle, DEF or MDEF (whichever is lower) increases by 5%.
+- **Creeping Tide** (Ползучий прилив) | accessoir | HP 509, INT 75 | INT +8%. After attacking and dealing damage, 70% chance to reduse enemy's MDEF for 20% by 1 turn.
+- **Dimensional Jewel** (Бриллиант измерения) | accessoir | HP 509, INT 75 | INT +8%. When attacking with a skill, 30% chance t reduce cooldown by 1
+- **Divine Boots** (Божественные сапоги) | accessoir | HP 509, DEF 48 | DEF +8%. Mobility +1.
+- **Draupnir** (Драупнир) | accessoir | INT 75, MDEF 43 | INT +8%. When attacked with a ranged attack, reflects damage taken this time by 30%.
+- **Elven Belt** (Эльфийский пояс) | accessoir | HP 509, DEF 48 | When attacked with a ranged attack, DEF and MDEF increase by 10% in battle.
+- **Elven Ring** (Эльфийское кольцо) | accessoir | HP 509, ATK 75 | When attacking, ATK and DEF increase by 8%.
+- **Eye of the Beholder** (Око смотрящего) | accessoir | INT 75, MDEF 43 | INT +8%. When attacking, after battle, grants a 50% chance to reduce enemy's damage dealt to 15%. Lasts 1 turn.
+- **Giant Belt** (Пояс великана) | accessoir | HP 509, DEF 48 | When attacked with a melee attack, DEF and MDEF increase by 10% in battle.
+- **Goddess Tear** (Слеза богини) | accessoir | INT 75, MDEF 43 | Healing effects +15%. After taking action, dispels 2 debuff from 2 nearby friendly unit within 2 blocks (not including this unit).
+- **Heart of Gaia** (Сердце Геи) | accessoir | ATK 75, DEF 43 | All stats increase by 5%. Immune to Curse of Wounding (healing received is converted into damage) and Heal Reversal (healing applied is converted into damage).
+- **Heart of Redemption** (Сердце искупления) | accessoir | INT 75, MDEF 43 | Healing effects +15%. Immune to fixed damage.
+- **Holy Ark** (Священный ковчег) | accessoir | HP 509, MDEF 48 | HP +8%. When attacked with a melee attack, reflects 30% damage.
+- **Holy Grail** (Святой грааль) | accessoir | INT 75, MDEF 43 | INT +5%. When dealing damage, restores 15% HP of other friendly unit 1 block adjacent to you after taking action.
+- **Holy Ring** (Святое кольцо) | accessoir | INT 75, MDEF 43 | INT +8%. Immune to active skill silence.
+- **Insidious Pendant** (Кулон заговора) | accessoir | ATK 75, SKL 37 | All stats increase by 5%. When entering battle, crit increases by 5%.
+- **Judge Talisman** (Талисман судьи) | accessoir | ATK 75, DEF 43 | ATK +8%. When battling against Holy units, ATK increases by an extra 12%.
+- **Jugler Plushy** (Плюшевый Джаглер) | accessoir | HP 509, INT 75 | Heal effect +15%. When you use a single unit assist skill, the effect lasts +1 turn.
+- **King Amulet** (Амулет короля) | accessoir | HP 509, DEF 48 | When a friendly unit is within 2 blocks, in battle, DEF and MDEF is increase by 10%.
+- **Law of Creation** (Закон созидания) | accessoir | HP 509, INT 75 | INT +8%. When attacking and entering battle, if the skill used is super effective against the enemy hero, than the hero deals 10% increased magic damage.
+- **Lone Star Armlet** (Браслет одинокой звезды) | accessoir | HP 509, ATK 75 | When no friendly units within 2 blocks, ATK and DEF increase by 10% during combat.
+- **Mastermind's Insight** (Проницательность Серого кардинала) | accessoir | ATK 75, INT 75 | ATK and INT +8%. When active attack, damage ignores enemy [shield] (including fixed damage).
+- **Oceanic Essence Vial** (Флакон Океанической Эссенции) | accessoir | HP 509, INT 75 | Healing power +10%, HP +5%. When casting skills, for each allied unit hit, the hero receives 1 stack: “At the end of the action or when being attacked and receiving damage, restores the HP of allies whose HP is less than 80% within a radius of 2 tiles by 1.5x INT and remove this effect.” Maximum 5 stacks
+- **Overlord Badge** (Значок повелителя) | accessoir | HP 509, ATK 75 | All stats +5%. Grants immunity to DEF and MDEF reduction, ATK and INT reduction, mobility reduction.
+- **Prisoner's Gear** (Сокровище узника) | accessoir | HP 509, ATK 75 | ATK +8%. When battling against Cavalry, increases ATK by an additional 12%.
+- **Shears of Eternal Doom** (Ножницы вечного судного дня) | accessoir | ATK 75, INT 75 | ATK, INT +5%. When using a skill to attack an enemy whose percentage is no higher than the unit's, the duration of 5 random buffs on the enemy at the end of the battle will be reduced by 1 turn. If the enemy has no buffs, damage dealt in this battle will be increased by 8%.
+- **Slayer's Emblem** (Эмблема истребителя) | accessoir | HP 509, ATK 75 | ATK +8%. When battling against Fliers, ATK increases by extra 12%.
+- **Spirit Boots** (Ботинки духа) | accessoir | HP 509, DEF 48 | DEF +8%. Can move 2 blocks after attacking a target. (cannot be equipped by Holy, Demon and Ranged)
+- **Star Earring** (Звёздные серьги) | accessoir | HP 509, INT 75 | INT +8%. When battling against Assassin and Archer DEF increases by 30%.
+- **Swordsmith's Medal** (Медаль кузнеца) | accessoir | DEF 48, MDEF 43 | All stats +5%. Immune to fixed damage and effects that silence active skills.
+- **The Edge of Memories.** (Лезвие воспоминаний) | accessoir | ATK 75, DEF 43 | ATK +8%. When entering battle with a damage-dealing skill, 30% chance to reduce that skill's cooldown by 1-2 at random.
+- **Thor's Necklace** (Ожерелье Тора) | accessoir | ATK 75, DEF 43 | ATK +5%. When initiating battle, has a 50% chance to deal fixed damage once to the enemy unit after battle. This damage is equal to 1x the hero's attack.
+- **True Cross** (Истинный крест) | accessoir | HP 509, INT 75 | Healing effects +15%. When battling against Demons and Mages, INT, DEF and MDEF increase by 20%.
+- **Twilight Star** (Сумеречная звезда) | accessoir | ATK 75, INT 75 | ATK and INT +5%. Before initiating battle, deales fixed damage to the enemy 1 time, equal to 1x of hero's ATK or INT (whichever is lowest). If the enemy is formed of mixed units, they will not be unvulnerable to damage dealed this time.
+- **Veil of Light** (Пелена света) | accessoir | HP 509, MDEF 48 | MDEF +8%. Immune to DEF and MDEF reduction.
+- **Vidar's Rose** (Роза Видара) | accessoir | INT 75, MDEF 43 | INT +8%. When dealing damage on your turn is 50% chance to dispell 1 buff from the enemy.
+- **Winged Shin Guards** (Крылатые щитки на голень) | accessoir | ATK 75, DEF 43 | ATK +8%. When attacked, DEF increases by 10%.
+- **Wings of Hidden Splendor** (Крылья скрытого великолепия) | accessoir | HP 509, ATK 75 | All attributes +5%. At the end of the action, if the hero has not dealt any damage, there is a 100% chance to gain +2 mobility. Lasts 1 round. (If there is already another mobility boost, gives Mobility +3)
+- **---** (Броня 9) | body | HP 509, DEF 59 | HP +10%. When attacked by an enemy whose mobility is lower than the unit's and the unit enters combat, the enemy is given a 'damage taken +20%' debuff for 2 turns.
+- **---** (Броня 10) | body | HP 509, DEF 59 | HP +10%. When actively attacking, if the target has a debuff before combat begins, deals fixed damage equal to 0.5x MDEF. Damage taken during combat is reduced by 15%. All this effects increases once for each additional debuff (up to a maximum of 3 times).
+- **Aeneas' Armor** (Броня Энея) | body | HP 437, DEF 65 | DEF +10%. Received Heal Effect +10%.
+- **Aeolus' Battle Armor** (Боевая броня Эола) | body | HP 437, DEF 65 | HP and DEF +5%. When under ranged attack, has a 30% chance to lower damage taken by your unit in this battle by 30%.
+- **Alliance Robes** (Одеяния Альянса) | body | HP 509, DEF 59 | HP +10%. Hero DEF and MDEF inrease by 8%, when not composed of mixed force.
+- **Ancient Plate Armor** (Древний доспех) | body | HP 437, DEF 65 | DEF +10%. Fixed damage taken decreased by 10%.
+- **Arcane Battlegarb** (Таинственный боевой доспех) | body | HP 437, DEF 65 | HP and MDEF +5%. When attacking, after battle deals fixed damage once to the enemy (Damage - 1,5x Hero's MDEF).
+- **Arcane Tribute** (Тайная дань) | body | HP 583, DEF 54 | If the unit's HP is above 50%, DEF and MDEF +8%. If HP is below 50%, healing power and received healing +8%.
+- **Assault Suit** (Костюм штурма) | body | HP 509, DEF 59 | HP +5%. When attacking, increases DEF and MDEF by 10%.
+- **Azure's Legend** (Лазаревая легенда) | body | HP 509, DEF 59 | HP +10%. When unit HP is above 50%, DEF increases by 10%. When unit HP is below 50%, MDEF increases by 10%.
+- **Baldr's White Robe** (Белая мантия Бальдра) | body | HP 583, DEF 54 | MDEF +10%. Before being forced into battle through melee attack, 20% chance that the unit's damage will not e reduced in melee battle.
+- **Bloodline Magic Armor** (Броня родовой магии) | body | HP 437, DEF 65 | HP and DEF +5%. When under melee attack, has a 30% chance to lower damage taken by your unit in this battle by 30%.
+- **Carbon Fiber Armor** (Углеродная броня) | body | HP 437, DEF 65 | When unit HP is about 50%, DEF and MDEF increase by 8%. When unit HP is below 50%, ATK and SKILL increase by 8%.
+- **Cloak of Defiance** (Плащ неповиновения) | body | HP 509, DEF 59 | DEF and MDEF +5%. When attacked with a range attack, deals fixed damage to enemy (damage = 1,5x Hero's MDEF)
+- **Dark Robe** (Тёмная мантия) | body | HP 583, DEF 54 | HP +5%. When attacked with a range attack, DEF and MDEF increase by 15%.
+- **Death's Robe** (Мантия смерти) | body | HP 583, DEF 54 | Chance of being criically hit is reduced by 40%. When attacked, 30% chance to increase enemy's damage taken by 20%. Lasts 2 turn.
+- **Demon Lizard Skin** (Кожа ящерицы - демона) | body | HP 509, DEF 59 | HP +10%. When attacked, 50% to deal one random debuff
+- **Demonic Cuirass of Ruin** (Демоническая кираса разрушения) | body | HP 437, DEF 65 | HP, DEF +5%. Before entering combat applies one random non-repeating debuff to the enemy. If the enemy has [Lethal Damage Resistance] converts one of buffs into a random non-repeating debuff.
+- **Flame Spirit Robe** (Мантия Духа пламени) | body | HP 583, DEF 54 | HP +5%, MDEF +5%. If the unit consists of a [mixed forces] removes 1 debuff from itself when hit by a skill. Does not die when receiving fatal damage from AoE (triggers 1 time per battle).
+- **Forbidden Defender's Armor** (Доспехи хранителя) | body | HP 437, DEF 65 | DEF and MDEF +5%. When forced into battle, has a 30% chance to reduce unit damage taken in this battle by 20%.
+- **Frontier Vangard Armor** (Броня пограничного авангарда) | body | HP 437, DEF 65 | DEF and MDEF +5%. When guarding, DEF and MDEF increase by a futher 10%.
+- **Fujin's Wing** (Крылья Хугина) | body | HP 583, DEF 54 | HP +5%. When melee attacked, DEF and MDEF +15%.
+- **Gaea's Armor** (Броня Геи) | body | HP 437, DEF 65 | When attacked, DEF increases by 15%. When unit's HP is above 80%, Mdamage taken decreases by 10%.
+- **Galaxy Cloak** (Галактический плащ) | body | HP 583, DEF 54 | MDEF +10%, HP +5%.
+- **Gargoyle Jacket** (Куртка горгульи) | body | HP 509, DEF 59 | HP +5%. When attacked, DEF increases by 15%.
+- **Giant's Resolve** (Решимость гиганта) | body | HP 437, DEF 65 | DEF +10%. Chance of being critically hit -20%.
+- **Gift of the Depths** (Дар глубин) | body | HP 509, DEF 59 | HP +10%. When actively attacking and entering battle, the damage received in battle is reduced by 6% for each cell moved before the battle (up to 18%).
+- **Goddess Dress** (Ряса Богини) | body | HP 583, DEF 54 | DEF +10%. Received Heal Effect +10%.
+- **Hunter King's Harness** (Охотничьи угодья) | body | HP 509, DEF 59 | HP and DEF +5%. When entering battle, if the SKILL is higher than the enemy, there is a 30% chance of reducing damage taken by 20%.
+- **Last Rites** (Последние обряды) | body | HP 509, DEF 59 | DEF +10%. When HP of this unit is on 100%, lowers all damage taken by 40%.
+- **Mirror Armor** (Зеркальная броня) | body | HP 437, DEF 65 | HP and DEF +5%. Before attacked with a melee attack, deals fixed damage to enemy (damage - 1,5x Hero's DEF)
+- **Monkey King's Vest** (Жилет Короля обезьян) | body | HP 509, DEF 59 | When attacked, ATK and Crit increase by 15%.
+- **Mossvine Carapace** (Панцирь Мохового винограда) | body | HP 509, DEF 59 | HP and DEF +5%. Before entering combat, there is a 25% chance that the terrain the unit is on will be considered 'forest' for 1 turn.
+- **Nebulous Robe** (Мрачные одеяния) | body | HP 583, DEF 54 | HP +10%. When initiating battle, reflect demage taken is reduced by 30%.
+- **Noble Armor** (Благородная броня) | body | HP 437, DEF 65 | DEF +10%. Reduce AoE damage by 10%.
+- **Regal Regalia** (Царственные регалии) | body | HP 583, DEF 54 | HP +10%. When HP is 100%, the chance of getting a critical hit is reduced by 100%.
+- **Ritual of Confusion** (Ритуал замешательства) | body | HP 583, DEF 54 | AoE damage taken decreases by 15% and healing effects +10%.
+- **Shimmering Battlesuit** (Сияющие латы) | body | HP 509, DEF 59 | AoE damage taken decreases by 20%. When forced into battle, 50% chance to reduce enemy's ATK and INT by 20% before battle. Lasts 1 turn.
+- **Sun Praiser`s Chainmail** (Кольчуга Солнечного Поклонника) | body | HP 437, DEF 65 | HP and DEF +5%. When attacked by enemy and enter into battle, has a 100% chance to dispel 1 buff from the enemy.
+- **Tennyo's Robe** (Мантия Теннио) | body | HP 583, DEF 54 | HP +10%. When attacked, 30% chance to dispel 1 enemy's buff and inflict 1 random debuff to the enemy.
+- **The Reaper's New Clothes** (Новое одеяние жнеца) | body | HP 583, DEF 54 | Chance of being critically hit is redused by 40%. Before being forced into battle, 30% chance to reduse enemy's damage dealt by 20%. Lasts 2 turn.
+- **Tiamat's Blessing** (Благословение Тиамат) | body | HP 437, DEF 65 | HP and MDEF +5%. Unit takes 20% less Magic Damage when in mixed units.
+- **Twilight Armor** (Сумеречная броня) | body | HP 509, DEF 59 | MDEF +8%, DEF +8%.
+- **Twilight Guard** (Сумеречный страж) | body | HP 583, DEF 54 | MDEF +10%. Healing effect increased by 10%.
+- **---** (Головной убор 9) | hat | HP 583, MDEF 48 | DEF +10%. When a unit is attacked by an enemy with a debuff, the duration of one random debuff on the enemy is +1 and the duration of one random debuff on the unit is -1.
+- **---** (Головной убор 10) | hat | HP 364, MDEF 65 | HP +10%. At the end of the turn, if the unit is on 'Forest' or 'Plain terrain, it restores 15% of lost HP and gains 1 random effect.
+- **Aeneas' Helmet** (Шлем Энея) | hat | HP 583, MDEF 48 | HP +10%, DEF +5%.
+- **Assault Headgear** (Шапка штурма) | hat | HP 437, MDEF 59 | HP +5%. When attacking, increases DEF and MDEF by 10%.
+- **Benediction Coronet** (Благословение Коронет) | hat | HP 364, MDEF 65 | HP +10%. After taking action, grants 1 adjacent ally 20% increased DEF and immunity to Curse of Wounding (converts healing received into damage) and buff block for 1 turn.
+- **Call of Eternity** (Зов вечности) | hat | HP 437, MDEF 59 | HP +10%. When receiving damage, receives 'Damage increases by 15%' for 1 turn.
+- **Carbon Fiber Helm** (Углеродный Шлем) | hat | HP 583, MDEF 48 | When unit HP is above 50%, DEF and MDEF increase by 8%. When unit HP is below 50%, ATK and SKILL increase 8%.
+- **Charon** (Харон) | hat | HP 364, MDEF 65 | DEF +10%. After taking action has a 50% chance to increase all damage received by 15% for 1 enemy within 3 blocks. Lasts 1 turn.
+- **Chief's Helmet** (Шлем правителя) | hat | HP 583, MDEF 48 | HP+10%. After taking action grants 1 adjacent ally (not including this unit) 20% extra DEF and negates DEF and MDEF reduction effects and effects that prevent them from being healed for 1 turn.
+- **Dark Crown** (Тёмная корона) | hat | HP 364, MDEF 65 | MDEF +10%, HP +5%.
+- **Demon Dragon's Gaze** (Взгляд демона дракона) | hat | HP 437, MDEF 59 | HP +5%. When forced into battle by a ranged attack, Hero DEF increses by 15%.
+- **Demon Hunter`s Hat** (Шляпа Охотника на демонов) | hat | HP 364, MDEF 65 | HP +10%. At the end of the action, if there is an ally adjacent, the hero and a random ally nearby receive 'AoE damage taken reduced by 15%' and immunity to active skill silence for 1 turn.
+- **Doomsday Herald** (Вестник Судного дня) | hat | HP 437, MDEF 59 | MDEF +10%. After taking action has a 50% chance to render 1 enemy unit within 2 blocks unable to receive healing. Lasts 1 turn.
+- **Electric Headwear** (Повелитель разрядов) | hat | HP 364, MDEF 65 | HP +10%. After taking action, if another friendly unit is adjacent, then both the hero and 1 adjacent friendly unit deal 10% increased counterattack damage and gain immunity for displacement for 1 turn.
+- **Flower Boon Bonnet** (Шляпа с цветком) | hat | HP 437, MDEF 59 | HP+10%. After taking action, if this unit HP is below than 50%, heals 20% of HP.
+- **Forbidden Forest Helm** (Шлем Заключенного леса) | hat | HP 583, MDEF 48 | HP +5%. When attacked by an enemy whose HP is equal to or lower than yours, DEF +10% in battle.
+- **Frostfire Crown** (Корона ледяного пламени) | hat | HP 364, MDEF 65 | MDEF +10%. When initiating battle, damage taken is reduces by 10%.
+- **Fury of Tyr** (Ярость Тюра) | hat | HP 583, MDEF 48 | DEF +10%. After taking action, if you haven't dealt damage, skill damage is increased by 10% and counterattack damage increases by 10% for 1 turn.
+- **Gaea's Helmet** (Шлем Геи) | hat | HP 583, MDEF 48 | When attacked, MDEF increases by 15%. When unit HP is above 80%, physical damage taken is reduced by 10%.
+- **Glory of the World** (Сияние мира) | hat | HP 364, MDEF 65 | HP +10%. Before being forced into battle, heals 10% of HP if unit is formed of mixed units. Blocks fatal strikes caused by fixed damage (only triggers 1 time per battle).
+- **Jormungandr's Eye** (Око Ермунганда) | hat | HP 437, MDEF 59 | HP and Def +5%. After taking action, 50% chance to decrease damage dealt by 15% for 1 enemy within 2 blocks. Lasts 1 turn.
+- **King's Crown** (Королевская корона) | hat | HP 437, MDEF 59 | HP and MDEF +5%. After taking action, grants 1 adjacent friendly unit (not including this unit) 20% extra damage for 1 turn).
+- **Legend of the Mermaid** (Легенда о русалке) | hat | HP 437, MDEF 59 | HP +10%. When actively attacking removes 1 debuff from yourself before entering combat.
+- **Loki's Mask** (Маска Локи) | hat | HP 437, MDEF 59 | HP +5%. When attacked with a melee attack, DEF increases by 15%.
+- **Njord's Feathered Crown** (Перьевая корона Ньорда) | hat | HP 437, MDEF 59 | HP +10%. When battling unit with les HP, DEF and MDEF increase by 15%.
+- **Odin's Battle Helm** (Боевой шлем Одина) | hat | HP 364, MDEF 65 | MDEF +10%. When eliminating an enemy on this turn, dispels 5 buff from 1 enemy within 3 blocks after taking action.
+- **Reaper Breath** (Дыхание жнеца) | hat | HP 583, MDEF 48 | HP +10%. When eliminating enemy on this turn, after taking action, deals fixed damage once to enemies within 2 blocks at the end of your next turn (damage = 20% of max HP).
+- **Rigel Helm** (Шлем Виндлера) | hat | HP 583, MDEF 48 | HP +10%. Increases counterattack damage by 15% when guarding allies.
+- **Shadow of the Night Owl** (Тень ночной совы) | hat | HP 437, MDEF 59 | HP +10%. If at the end of the action there are no enemies within 2 blocks, receives 'Skill damage increased by 5' and 'AoE damage increased by 10', lasts 1 turn.
+- **Snow Beanie** (Снежная шапочка) | hat | HP 437, MDEF 59 | HP +10%. When attacked and forced into battle, 50% to increase DEF by 20%.
+- **Soul Stealer Headdress** (Головной убор похитителя душ) | hat | HP 364, MDEF 65 | MDEF +10%. After taking action, 50% chance to silence active skills of 1 enemy within 3 blocks. Lasts 1 turn.
+- **Star crown** (Завеса звезд) | hat | HP 364, MDEF 65 | HP +10%. If a unit's HP >80%, after being healed by other friendly units, receives 'skill damage increased by 10%' and 'normal atack damage +10%', lasts 1 round.
+- **Tennyo's Headdress** (Головной убор Теннио) | hat | HP 364, MDEF 65 | HP +10%. After taking action, 100% chance to grant 1 random buff to 1 friendly unit within 2 blocks (not including this unit).
+- **Tiara** (Тиара) | hat | HP 364, MDEF 65 | When unit HP is at 100%, MDEF and DEF increase by 15%.
+- **Trueseer's Helm** (Шлем Истинного провидца) | hat | HP 583, MDEF 48 | DEF +10%. If a unit is moved, teleported, or ends an action on defensive terrain, gains the effect of 'Mobility +1' and 'Immunity to Mobility reduction' for 1 turn.
+- **Twilight Butterfly Reverie** (Сумеречная бабочка грез) | hat | HP 364, MDEF 65 | HP +10%. When receiving the 'Act again' effect, there is a 100% chance to receive a random buff.
+- **Twilight Helmet** (Сумеречный шлем) | hat | HP 437, MDEF 59 | MDEF +8%, DEF +8%.
+- **Utlimate Ear Muffs** (Меховые наушники) | hat | HP 364, MDEF 65 | HP +10%. After taking action makes 1 adjacent ally take 15% less damage and become immune to fixed damage for 1 turn.
+- **Vampire's Mask** (Маска вампира) | hat | HP 583, MDEF 48 | DEF +10%. After taking action has a 50% chance to reduce the DEF of 1 enemy within 2 blocks by 20%. Lasts 1 turn.
+- **Winged Helm of Twilight** (Крылатый шлем сумерек) | hat | HP 583, MDEF 48 | HP +10%. Before actively entering battle, adds 8% of the higher attribute of DEF or MDEF to lower.
+- **Witch's Reminiscence** (Отголосок ведьмы) | hat | HP 364, MDEF 65 | HP +10%. After taking action, increses SKILL of 1 nearby friendly unit by 20%. Grants immunity to heal reversal (healing dealt is converted into damage) and effectsthat stop you from acting again for 1 turn.
+- **Wrath of the Hierophant** (Гнев Иерофанта) | hat | HP 583, MDEF 48 | HP +10%. When attacked, ATK increases by 8%.
+- **Yggdrasil Wreath** (Венок Иггдрасиля) | hat | HP 364, MDEF 65 | HP +10%. After taking action, grants 1 friendly unit near you (not including this unit) 20% extra MDEF and negates stun, buff block and speed decrease effects for 1 turn.
+- **---** (Оружие 9) | weapon | HP 437, ATK 107 | ATK +10%. When actively attacking and entering combat, if the enemy has debuffs, 10% of their DEF is ignored. Also before combat removes buffs equal to the number of debuffs on the target (maximum 5).
+- **---** (Оружие 10) | weapon | ATK 96, SKL 53 | ATK +10%. When doing a critical hit in battle during an active attack, the enemy's ATK/INT decreases by 25% and the unit's ATK/INT increases by 25%. Lasts for 2 turns.
+- **Allegiance Blade** (Меч клятвы) | weapon | HP 437, ATK 107 | ATK and DEF +5%. If you have a Fusion Power effect, ATK and DEF +5%.
+- **Astaroth** (Астарот) | weapon | HP 437, INT 107 | When battling enemies afflicted by debuff, INT increases by 15%. When attacking, 30% chance to stun the enemy after battle. Lasts 1 turn
+- **Balanced Blade** (Сбалансированный клинок) | weapon | ATK 107, SKL 43 | DEF and MDEF +5%. AoE - skill effective range +1. (Cannot be used on AoE-skills with a range of 1. Does not increase width of linear AoE-skills).
+- **Bathory, the Seductress** (Соблазнительница Баттори) | weapon | ATK 96, SKL 54 | Crit increases by 10%. After landing a critical hit in battle, deals fixed damage once to the enemy (damage = 1x own ATK).
+- **Blood Sword Hrunting** (Кровавый меч Хрунтинг) | weapon | ATK 107, SKL 43 | ATK +5%. Has 50% chance to deal extra fixed damage after actively dealing damage (Damage = 1x Hero's ATK).
+- **Bloodthorn Oath** (Клятва кровавого шипа) | weapon | HP 583, ATK 85 | ATK +10%. When using a skill to enter combat, the damage dealt by that skill increases by 5% for each turn of it cooldown (maximum 15%).
+- **Bloody Melody** (Кровавая мелодия) | weapon | ATK 107, SKL 43 | ATK +10%, DEF + 5%.
+- **Blue Moon** (Синяя луна) | weapon | HP 437, INT 107 | INT +10%, MDEF +5%.
+- **Blue Star** (Синяя звезда) | weapon | HP 583, ATK 85 | ATK, DEF and MDEF increase by 5% for every 1 block moved before battle (up to 15%).
+- **Bone-Crusher's Hammer** (Костедробящий молот) | weapon | HP 583, ATK 85 | ATK +10%. When initiating battle and before battle, nullifies all enemy armor skill (aside from max HP effects). If the target is a non-player hero, the effect will instead reduce DEF by 15%. Lasts 1 turn.
+- **Broken Star** (Разбитая звезда) | weapon | HP 583, ATK 85 | ATK+10%, DEF+5%.
+- **Charge Breaker Spear** (Копье Разрушителя заряда) | weapon | HP 583, ATK 85 | ATK +10%. When forced into battle, DEF increases by 2% for each cell moved by the enemy (up to 10%).
+- **Crystal Stinger** (Кристальное жало) | weapon | ATK 96, SKL 53 | Crit and Crit damage increased by 10%. If your SKILL is higher then the enemy's before battle, you ignore 20% of enemy's DEF in this battle.
+- **Cursed Lance** (Проклятое копье) | weapon | HP 583, ATK 85 | When attacking, DEF and MDEF +15%. After battle, 50% chance to silence enemy's active skills and prevent them from being healed. Lasts 1 turn.
+- **Demonslayer** (Убийца демонов) | weapon | ATK 107, SKL 43 | ATK and SKILL +8%. When attack results in a critical, dispels 1 enemy buff and apply 1 debuff.
+- **Devil Axe** (Дьявольский топор) | weapon | HP 364, ATK 118 | HP +5%, ATK +5%. When attacking, after battle deals fixed damage once to the enemy (damage = 1x Hero's ATK).
+- **Dragonslayer Gram** (Драконоборец Грам) | weapon | HP 437, ATK 107 | ATK and HP +8%. When battling against dragons, ATK, DEF and MDEF is increase by 10%.
+- **Extreme Magic Bow** (Экстремально магический лук) | weapon | ATK 107, SKL 43 | ATK +10%. Unit's damage in not reduced in melee battles.
+- **Feather Duster** (Метёлка из перьев) | weapon | HP 583, ATK 85 | Reduced damage dealt by 10%. Hero's normal attack range +1.
+- **Frostrend** (Морозное лезвие) | weapon | ATK 107, SKL 43 | ATK +10%. When attacking, 50% chance to reduce enemy's mobility by 2 blocks after battle. Lasts 1 turn.
+- **Gate of Truth** (Врата истины) | weapon | HP 583, INT 85 | When attacking, increases iNT, DEF and MDEF by 15%.
+- **Gift of Eternal Life** (Дар вечной жизни) | weapon | HP 583, INT 85 | INT +5%. When attacking,after battle heals friendly unit with the lowest HP (3x caster's INT).
+- **Goddess's Left Hand** (Левая рука богини) | weapon | HP 437, INT 107 | Healing Effects +15%. When attacking, after battle grants a 100% chance to reduce enemy's mobility by 2 blocks. Lasts 1 turn.
+- **Heart Cleance** (Очищение сердца) | weapon | HP 437, INT 107 | INT +10%. When actively entering battle, has a 100% chance of preventing enemy from receiving buffs for 1 turn.
+- **Hydra's Bow** (Лук гидры) | weapon | ATK 107, SKL 43 | ATK +10%. Before attacking, 50% chance to reduce enemy's damage dealt by 20%. Last 1 turn.
+- **Last Knight** (Последний рыцарь) | weapon | HP 583, ATK 85 | ATK +10%. When attackng, 50% to reduce enemy's ATK and INT by 20%. Lasts 1 turn.
+- **Lurker's Sting** (Жало скрытня) | weapon | ATK 107, SKL 43 | Crit chance +10%, HP +5%. If moving fewer than 3 blocks, gains +1 unit range when using a physical damage skill to enter battle.
+- **Mechsoul Smiter** (Ударник Мехдуши) | weapon | HP 583, ATK 85 | ATK +10%. When actively attacking and entering battle, if the enemy has the [Deadly Damage Resistance] effect, gains 'Damage +20%' for 1 turn.
+- **Mimir's War-axe** (Молот Мимира) | weapon | HP 583, ATK 85 | ATK +10%. After attacking and killing an enemy, or whenever the ally dies, dispel 1 debuff from youself and restore 20% HP, while also gaining Hero Damage +20% for 1 turn.
+- **Miracle Staff** (Чудесный посох) | weapon | HP 437, INT 107 | AoE skill damage increases by 15%. When dealing damage, there is 30% chance the enemy will receive a debuff.
+- **Mistletoe** (Омела) | weapon | HP 437, INT 107 | Healing effects +15%. When attacking, after battle enemy's damage dealt decreases by 20%. Lasts 1 turn.
+- **Mjolnir** (Мьельнир) | weapon | HP 583, ATK 85 | ATK +10%. Before attacking, 100% chance to dispel 1 buff from the enemy.
+- **Night Bloom** (Цветок ночи) | weapon | HP 437, INT 107 | INT +10%. Dispels 1 debuff whn casting skills on friendly units.
+- **Nighthawk** (Козодой) | weapon | ATK 96, SKL 54 | ATK +10%, MDEF +5%.
+- **Oath of Justice** (Клятва справедливости) | weapon | HP 583, ATK 85 | DEF +8%, MDEF +8%.
+- **Olver's Staff** (Посох Олвера) | weapon | HP 437, INT 107 | Healing effects +15%. When attacking, after battle grants a 50% chance to increases enemy's damage taken by 20%. Lasts 1 turn.
+- **Pale Staff** (Блеклый посох) | weapon | HP 437, INT 107 | Damage increases by 15% when casting single-target skills. When actively entering battle, has 50% chance of afflicting the enemy with a random debuff. Lasts for 1 turn.
+- **Peacemaker** (Миротворец) | weapon | HP 364, ATK 118 | ATK +10%. Before attacking, 50% chance to nullify enemy's passive skills. Lasts 2 turns.
+- **Prismatic Destroyer** (Призмовый разрушитель) | weapon | ATK 107, SKL 43 | ATK +10%, AoE damage +10%.
+- **Purgatory** (Чистилище) | weapon | HP 437, INT 107 | INT +5%. When attacking, at the end of the next turn the enemy takes the fixed damage once (Damage = 2x Hero's INT).
+- **Queen's Scepter** (Скипетр королевы) | weapon | HP 583, INT 85 | When unit HP is about 80%, INT increases by 15%.
+- **Ragnarok** (Рагнарёк) | weapon | HP 364, ATK 118 | ATK +10%. Before attacking, 100% chance to deal fixed damage once to the enemy (damage = 1x Hero's ATK).
+- **Red Moon** (Красная луна) | weapon | HP 437, INT 107 | INT +10%, HP +5%.
+- **Roar of the Titan** (Рев титана) | weapon | HP 364, ATK 118 | ATK +10%. If a unit moves 3 or more tiles during an active attack the enemy's DEF is -30% for 1 turn.
+- **Routing Light** (Копье сокрушения) | weapon | HP 583, ATK 85 | ATK +10%. Damage dealt is increased by 2% for each block, moved before initiating battle (up to 10%). When moving 3 or more blocks, the enemy's Guard is disabled for 1 turn after battle.
+- **Scarlet Reaper** (Алый жнец) | weapon | HP 364, ATK 118 | ATK +10%. Before actively dealing damage, if the enemy's HP is less then 100%, damage dealt this time is increased by 5%, and after dealing damage, deals fixed damage 1 time equal to Hero's ATKx0,5.
+- **Scepter of Divinity** (Божественный скипетр) | weapon | HP 437, INT 107 | HP +5%. When on terrain with no defensive bonus and using ranged skills to initiate battle, unit range is increased by 1. (Skills that ignored melee penalty override this effect).
+- **Seal Guardian** (Страж печати) | weapon | HP 437, ATK 107 | ATK +10%, DEF + 5%.
+- **Seething Scale** (Кипящая чешуя) | weapon | HP 437, ATK 107 | ATK +10%. When activate act again, gains 'Skill damage increased by 10%', lasts 1 turn.
+- **Sigil of Storms** (Печать бури) | weapon | HP 583, ATK 85 | DEF +10%. Before initiating battle with a melee attack, has 100% chance to deal fixed damage once to the enemy equal to 1x Hero's DEF.
+- **Silverswift Blades** (Серебрянные Быстрые Клинки) | weapon | ATK 96, SKL 53 | ATK +10%. When actively attacking and entering battle, the chance of a critical hit and critical damage increase by 5% for each tile between unit and enemy (up to 15%)
+- **Spirit Griever** (Дух печали) | weapon | ATK 96, SKL 54 | When attacking, increases Crit by 15% and reduses damage taken by 30%.
+- **Starstrung Impaler** (Звездный пронзитель) | weapon | ATK 107, SKL 43 | ATK +10%. Before entering battle, if the target's HP is above 80%, the enemy will be afflicted with the 'DEF -30%' debuff for 1 turn.
+- **Throne Guardian** (Страж трона) | weapon | HP 364, ATK 118 | ATK +10%, HP +5%.
+- **Ullr's Bow** (Лук Уллра) | weapon | ATK 107, SKL 43 | Physical damage decreases by 10%. Unit range increases by 1.
+- **Unstoppable Knight** (Рыцарь ветра) | weapon | HP 437, ATK 107 | ATK +10%. When initiating battle against the enemy that has 100% HP, ATK, DEF and MDEF increase by 5%.
+- **Vileweaver** (Ткач зла) | weapon | HP 437, INT 107 | HP +5%. After using a skill on an enemy, there is a 100% chance to apply 1 random debuff.
+- **Wind Cutter Dagger** (Кинжал режущий ветер) | weapon | ATK 96, SKL 54 | ATK +10%. When initiating battle, has a 50% chance to reduce the enemy's DEF by 20% after battle. Lasts 1 turn.
+- **Yggdrasil Branch** (Ветвь Иггдрасиля) | weapon | HP 583, ATK 85 | DEF +10%. In battle, ignores 15% of enemy's DEF.

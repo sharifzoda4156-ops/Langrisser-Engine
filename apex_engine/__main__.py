@@ -41,6 +41,13 @@ def main():
     selfplay.add_argument("--output", required=True, help="a new directory")
     serve = commands.add_parser("serve", help="start loopback-only JSON HTTP stand")
     serve.add_argument("--port", type=int, default=8765)
+    league = commands.add_parser("league", help="run a league tournament between agents")
+    league.add_argument("--player", action="append", required=True, help="participant as NAME=random, NAME=heuristic, or NAME=cmd:COMMAND")
+    league.add_argument("--scenario", action="append", help="scenario path")
+    league.add_argument("--games", type=int, default=4, help="even number of games per pair per scenario")
+    league.add_argument("--seed", type=int, default=1)
+    league.add_argument("--move-timeout", type=float, default=10, help="move timeout in seconds")
+    league.add_argument("--output", required=True, help="a new directory")
     content = commands.add_parser("content", help="build, compose and verify regional content snapshots")
     content_commands = content.add_subparsers(dest="content_command", required=True)
     build = content_commands.add_parser("build", help="freeze exact catalog revisions for a regional date")
@@ -91,6 +98,9 @@ def main():
             finally:
                 server.server_close()
             return 0
+        elif args.command == "league":
+            from .league import run_league
+            result = run_league(args.player, args.scenario, args.games, args.seed, args.move_timeout, args.output)
         else:
             stand = Stand(args.db)
             if args.command == "create":

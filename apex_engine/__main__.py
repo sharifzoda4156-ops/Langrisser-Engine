@@ -39,6 +39,14 @@ def main():
     selfplay.add_argument("--players", nargs=2, choices=("random", "heuristic"),
                           default=["heuristic", "random"])
     selfplay.add_argument("--output", required=True, help="a new directory")
+    league = commands.add_parser("league", help="run a tournament league between participants")
+    league.add_argument("--scenario", action="append", help="scenario files")
+    league.add_argument("--snapshot", help="sealed content snapshot")
+    league.add_argument("--player", action="append", required=True, help="participant NAME=random, NAME=heuristic, or NAME=cmd:<cmd>")
+    league.add_argument("--games", type=int, default=4, help="even number of games per pair per scenario")
+    league.add_argument("--seed", type=int, default=1)
+    league.add_argument("--move-timeout", type=float, default=10.0)
+    league.add_argument("--output", required=True, help="a new output directory")
     serve = commands.add_parser("serve", help="start loopback-only JSON HTTP stand")
     serve.add_argument("--port", type=int, default=8765)
     content = commands.add_parser("content", help="build, compose and verify regional content snapshots")
@@ -105,13 +113,17 @@ def main():
                 result = stand.submit_action(args.match_id, read_json(args.response))
             elif args.command == "replay":
                 result = stand.get_replay(args.match_id)
-            else:
+            elif args.command == "selfplay":
                 config = read_json(args.scenario)
                 if args.snapshot:
                     from .content import bind_snapshot
                     config = bind_snapshot(config, read_json(args.snapshot))
                 result = run_selfplay(stand, config, args.episodes,
                                       args.seed, args.players, args.output)
+            else:
+                from .league import run_league
+                result = run_league(args.scenario, args.snapshot, args.player,
+                                    args.games, args.seed, args.move_timeout, args.output)
         print(json.dumps(result, indent=2, sort_keys=True))
         return 0
     except (EngineError, OSError, ValueError, KeyError, TypeError) as error:
